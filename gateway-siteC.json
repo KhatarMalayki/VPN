@@ -1,0 +1,11 @@
+{
+  "relay_url": "wss://<RELAY_HOSTNAME_OR_IP>/ws",
+  "device_id": "siteC-gw1",
+  "device_token": "<DEVICE_TOKEN_FROM_ENROLL>",
+  "site_id": "siteC",
+  "overlay_ip": "100.64.3.10",
+  "advertised_subnets": ["192.168.30.0/24"],
+  "allowed_peer_subnets": ["192.168.10.0/24", "192.168.20.0/24"],
+  "mtu": 1400,
+  "keepalive_seconds": 15
+}

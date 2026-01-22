@@ -1,0 +1,14 @@
+{
+  "listen_addr": ":443",
+  "tls_cert_file": "C:/path/to/relay-cert.pem",
+  "tls_key_file": "C:/path/to/relay-key.pem",
+  "storage_backend": "sqlite",
+  "sqlite_path": "relay.db",
+  "devices_json_path": "devices.json",
+  "routes_json_path": "routes.json",
+  "enrollment_key": "CHANGE_ME_STRONG_ENROLLMENT_KEY",
+  "admin_token": "CHANGE_ME_ADMIN_TOKEN",
+  "overlay_cidr": "100.64.0.0/16",
+  "max_packets_per_second": 1000,
+  "max_packet_bytes": 65535
+}

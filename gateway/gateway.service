@@ -1,0 +1,11 @@
+[Unit]
+Description=OverlayVPN Gateway
+After=network.target
+
+[Service]
+ExecStart=/usr/local/bin/gateway -config /etc/overlayvpn/gateway-siteA.json
+Restart=always
+User=root
+
+[Install]
+WantedBy=multi-user.target
